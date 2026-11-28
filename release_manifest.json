@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "Bokura no Taiyou - Django & Sabata (Japan) (Rev 1) NTR-ALKJ-JPN",
+  "patches": [
+    {
+      "xdelta": "Bokutai_DS_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 2882904,
+        "md5": "a6ba027363c1861b6b7368575deef6c5",
+        "sha1": "e8008bfb6d1460184491577b2071039a1a9e3382",
+        "sha256": "970bcbad49caef528af04ca32259ac0907ad86d29fc8c9010907aec71af3b37c"
+      },
+      "source": {
+        "size": 134217728,
+        "md5": "8c26d36e44cf1a8186c5f110739d0511",
+        "sha1": "0774a7195cef2815002449f991a1f2b67c633d03",
+        "sha256": "4409982d3a943e07c5e7c8ecb45651c846ece3fa3b15e015464c4ed84661c137"
+      },
+      "result": {
+        "size": 111401640,
+        "md5": "b72556d928217052f58319b50278843c",
+        "sha1": "c339ac2c9b61fcd8b91a5768c41b4bd7f934493b",
+        "sha256": "e7c7b7576db72296cf5fcce67a1967f0ae58a3b9694b182214eaca1ea82c2f9e"
+      }
+    }
+  ]
+}
